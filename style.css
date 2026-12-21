@@ -782,3 +782,39 @@ color:#0f172a;
 justify-content:center;
 
 }
+
+/*==========================
+Card Headings & Bullet Lists
+==========================*/
+
+.project-card h4{
+
+color:#ffffff;
+
+margin:18px 0 8px;
+
+}
+
+.card-list{
+
+padding-left:20px;
+
+text-align:left;
+
+}
+
+.card-list li{
+
+color:#cbd5e1;
+
+margin:8px 0;
+
+}
+
+.contact-card a{
+
+color:#38bdf8;
+
+text-decoration:none;
+
+}
