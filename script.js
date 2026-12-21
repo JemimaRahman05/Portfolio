@@ -3,11 +3,11 @@
 // =========================
 
 const words = [
-    "Computer Science Student",
-    "Machine Learning Enthusiast",
-    "Data Science Learner",
-    "Web Developer",
-    "AI Explorer"
+    "ML & Backend Developer",
+    "LLM & RAG Builder",
+    "FastAPI Developer",
+    "Data Science Intern",
+    "Computer Science Student"
 ];
 
 let wordIndex = 0;
